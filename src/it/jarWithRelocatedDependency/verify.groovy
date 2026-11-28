@@ -25,7 +25,7 @@ UsedDeclaredArtifacts:
 UsedUndeclaredArtifactsWithClasses:
 
 UnusedDeclaredArtifacts:
- axis:axis-ant:jar:1.4:compile
+ org.apache.maven.shared.dependency-analyzer.tests:fixture-relocated:jar:1.0:compile
 
 TestArtifactsWithNonTestScope:
 '''

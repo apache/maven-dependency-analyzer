@@ -25,7 +25,7 @@ UsedDeclaredArtifacts:
 UsedUndeclaredArtifactsWithClasses:
 
 UnusedDeclaredArtifacts:
- dnsjava:dnsjava:jar:2.1.8:compile
+ org.apache.maven.shared.dependency-analyzer.tests:fixture-unnamed:jar:1.0:compile
 
 TestArtifactsWithNonTestScope:
 '''

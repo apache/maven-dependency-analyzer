@@ -28,10 +28,10 @@ import jarWithTestDependency.project1.Project1;
  */
 public class Project2
 {
-    // using a constant from JUnit requires junit dependency but is not detected since the constant
+    // using a constant from fixture-test requires the fixture-test dependency but is not detected since the constant
     // value is copied, then nothing can be detected in bytecode
     // Not the case any more, since we sniff it from the constant pool
-    public final static int STATUS_ERROR = junit.runner.TestRunListener.STATUS_ERROR;
+    public final static int STATUS_ERROR = fixture.test.runner.TestRunListener.STATUS_ERROR;
 
     public Project2()
     {

@@ -18,7 +18,7 @@
  */
 package it;
 
-import org.junit.Test;
+import fixture.test.Test;
 
 public class RuntimeConsumerTest {
     @Test

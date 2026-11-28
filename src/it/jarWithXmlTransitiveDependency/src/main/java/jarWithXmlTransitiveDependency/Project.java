@@ -19,11 +19,11 @@ package jarWithXmlTransitiveDependency;
  * under the License.
  */
 
-import org.dom4j.Text;
+import fixture.xml.Text;
 import org.xml.sax.Parser;
 
 /**
- * Dependency on dom4j gives xml-apis transitive dependency, which contains SAX Parser class. But SAX Parser is available in
+ * Dependency on fixture-xml gives xml-apis transitive dependency, which contains SAX Parser class. But SAX Parser is available in
  * JDK: no need to declare a direct dependency.
  * 
  */

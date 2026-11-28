@@ -18,6 +18,6 @@
  */
 package it;
 
-import org.junit.rules.ExternalResource;
+import fixture.test.ExternalResource;
 
 public class Provider extends ExternalResource {}

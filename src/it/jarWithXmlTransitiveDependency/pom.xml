@@ -33,9 +33,9 @@
 
   <dependencies>
     <dependency>
-      <groupId>dom4j</groupId>
-      <artifactId>dom4j</artifactId>
-      <version>1.6.1</version>
+      <groupId>org.apache.maven.shared.dependency-analyzer.tests</groupId>
+      <artifactId>fixture-xml</artifactId>
+      <version>1.0</version>
     </dependency>
   </dependencies>
 

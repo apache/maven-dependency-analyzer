@@ -22,7 +22,7 @@ package inlinedStaticReference;
 import java.io.File;
 import java.util.function.Function;
 
-import org.apache.commons.io.FileUtils;
+import fixture.io.FileUtils;
 
 public class Project
 {
@@ -31,7 +31,7 @@ public class Project
     public static final Function<String, File> souv = FileUtils::getFile;
 
     public Project() {
-        Function<Character, String> fn = org.apache.commons.lang.CharUtils::unicodeEscaped;
+        Function<Character, String> fn = fixture.lang.CharUtils::unicodeEscaped;
     }
 
 }
