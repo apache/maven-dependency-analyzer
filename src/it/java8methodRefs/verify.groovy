@@ -21,8 +21,8 @@ def analysis = new File(basedir, 'target/analysis.txt').text
 
 def expected = '''
 UsedDeclaredArtifacts:
- commons-io:commons-io:jar:2.17.0:compile
- commons-lang:commons-lang:jar:2.6:compile
+ org.apache.maven.shared.dependency-analyzer.tests:fixture-io:jar:1.0:compile
+ org.apache.maven.shared.dependency-analyzer.tests:fixture-lang:jar:1.0:compile
 
 UsedUndeclaredArtifactsWithClasses:
 

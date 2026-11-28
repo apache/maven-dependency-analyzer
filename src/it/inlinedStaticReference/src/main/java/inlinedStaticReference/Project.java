@@ -19,8 +19,8 @@ package inlinedStaticReference;
  * under the License.
  */
 
-import org.dom4j.Node;
-import org.dom4j.Text;
+import fixture.xml.Node;
+import fixture.xml.Text;
 
 public class Project
 {

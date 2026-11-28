@@ -32,9 +32,9 @@
 
   <dependencies>
     <dependency>
-      <groupId>axis</groupId>
-      <artifactId>axis-ant</artifactId>
-      <version>1.4</version>
+      <groupId>org.apache.maven.shared.dependency-analyzer.tests</groupId>
+      <artifactId>fixture-relocated</artifactId>
+      <version>1.0</version>
     </dependency>
   </dependencies>
 

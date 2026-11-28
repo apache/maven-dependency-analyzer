@@ -21,7 +21,7 @@ package unnamedPackageClassReference;
 
 public class Project
 {
-    // dnsjava 2.1.8 includes a class called "update"
+    // fixture-unnamed includes a class called "update" in the unnamed package
     public static final String UPDATE = "update";
 
     public Project()

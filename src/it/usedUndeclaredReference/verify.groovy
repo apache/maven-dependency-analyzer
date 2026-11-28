@@ -25,7 +25,7 @@ UsedDeclaredArtifacts:
 UsedUndeclaredArtifactsWithClasses:
 
 UnusedDeclaredArtifacts:
- dom4j:dom4j:jar:1.6.1:compile
+ org.apache.maven.shared.dependency-analyzer.tests:fixture-xml:jar:1.0:compile
 
 TestArtifactsWithNonTestScope:
 '''

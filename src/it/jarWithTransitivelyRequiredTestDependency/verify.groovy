@@ -23,7 +23,7 @@ def runtimeAnalysis = new File(basedir, 'runtime-consumer/target/analysis.txt').
 def expectedCompileAnalysis = '''
 UsedDeclaredArtifacts:
  org.apache.maven.shared.dependency-analyzer.tests:transitive-provider:jar:1.0:compile
- junit:junit:jar:4.13.2:compile
+ org.apache.maven.shared.dependency-analyzer.tests:fixture-test:jar:1.0:compile
 
 UsedUndeclaredArtifactsWithClasses:
 
@@ -34,7 +34,7 @@ TestArtifactsWithNonTestScope:
 
 def expectedRuntimeAnalysis = '''
 UsedDeclaredArtifacts:
- junit:junit:jar:4.13.2:compile
+ org.apache.maven.shared.dependency-analyzer.tests:fixture-test:jar:1.0:compile
 
 UsedUndeclaredArtifactsWithClasses:
 
