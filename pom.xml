@@ -187,6 +187,9 @@
               <goals>
                 <goal>verify</goal>
               </goals>
+              <scriptVariables>
+                <scriptVarVersionMaven>${mavenVersion}</scriptVarVersionMaven>
+              </scriptVariables>
               <properties>
                 <maven.compiler.source>${java.specification.version}</maven.compiler.source>
                 <maven.compiler.target>${java.specification.version}</maven.compiler.target>
