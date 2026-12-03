@@ -19,38 +19,38 @@
 
 def analysis = new File(basedir, 'target/analysis.txt').text
 
-def expected = '''
+def expected = """
 UsedDeclaredArtifacts:
 
 UsedUndeclaredArtifactsWithClasses:
 
 UnusedDeclaredArtifacts:
- org.apache.maven:maven-core:jar:3.9.12:compile
- org.apache.maven:maven-model-builder:jar:3.9.12:compile
- org.apache.maven:maven-settings-builder:jar:3.9.12:compile
+ org.apache.maven:maven-core:jar:${scriptVarVersionMaven}:compile
+ org.apache.maven:maven-model-builder:jar:${scriptVarVersionMaven}:compile
+ org.apache.maven:maven-settings-builder:jar:${scriptVarVersionMaven}:compile
 
 TestArtifactsWithNonTestScope:
-'''
+"""
 
-assert analysis == expected
+assert analysis == expected.toString()
 
 def analysisWeb1 = new File(basedir, 'web1/target/analysis.txt').text
 def analysisWeb2 = new File(basedir, 'web2/target/analysis.txt').text
 
-def expectedWeb = '''
+def expectedWeb = """
 UsedDeclaredArtifacts:
- org.apache.maven:maven-core:jar:3.9.12:compile
- org.apache.maven:maven-model-builder:jar:3.9.12:compile
+ org.apache.maven:maven-core:jar:${scriptVarVersionMaven}:compile
+ org.apache.maven:maven-model-builder:jar:${scriptVarVersionMaven}:compile
 
 UsedUndeclaredArtifactsWithClasses:
- org.apache.maven:maven-model:jar:3.9.12:compile
+ org.apache.maven:maven-model:jar:${scriptVarVersionMaven}:compile
   org.apache.maven.model.Plugin
 
 UnusedDeclaredArtifacts:
- org.apache.maven:maven-settings-builder:jar:3.9.12:compile
+ org.apache.maven:maven-settings-builder:jar:${scriptVarVersionMaven}:compile
 
 TestArtifactsWithNonTestScope:
-'''
+"""
 
-assert analysisWeb1 == expectedWeb
-assert analysisWeb2 == expectedWeb
+assert analysisWeb1 == expectedWeb.toString()
+assert analysisWeb2 == expectedWeb.toString()
