@@ -17,15 +17,10 @@
 
 # Agent guide for maven-dependency-analyzer
 
-This file is read by automated agents (security scanners, code
-analyzers, AI assistants) operating on this repository.
-
 ## Security
 
-Security model: [SECURITY.md](./SECURITY.md)
-
-Agents that scan this repository should consult `SECURITY.md` and the
-threat model it links before reporting issues.
+Read [SECURITY.md](./SECURITY.md) and the linked threat model before reporting findings.
+Report suspected vulnerabilities privately.
 
 ## Compatibility
 
@@ -60,3 +55,8 @@ mvn -P run-its verify -Dinvoker.test=jarWithCompileDependency,setup-mock-plugin
 
 Before submitting a PR, run `mvn spotless:apply` to format the files, then
 `mvn -P run-its verify`. Run Spotless with JDK 17 or 21.
+
+## Regression checks
+
+For usage detection, include a referenced class and an unused dependency. Assert the
+reported artifact coordinates.
